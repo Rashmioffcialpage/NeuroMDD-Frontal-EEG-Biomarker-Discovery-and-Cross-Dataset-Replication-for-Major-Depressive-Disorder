@@ -167,6 +167,65 @@ The reproduction script should regenerate all public, non-identifiable result ta
 - The study does not establish a clinically deployable MDD classifier.
 - NEMAR analysis replicates selected associations; it does not externally validate the MODMA-trained classifier.
 - Users are responsible for complying with all original dataset licenses, ethics requirements, and data-use agreements.
+  
+## Code Availability and Implementation Status
+
+This repository currently provides the research paper, methodological
+documentation, aggregate results, tables, and figures associated with the
+NeuroMDD study.
+
+The original analysis was developed through an iterative research workflow.
+The existing development notebook is therefore not presented as the official
+reproducible implementation. A cleaned and modular research pipeline is being
+prepared for a future release.
+
+The planned implementation will include:
+
+- EEG preprocessing and quality-control procedures
+- Extraction of the 58 prespecified EEG features
+- Participant-level MODMA statistical analysis
+- Temporal stability analysis
+- Cross-dataset replication using NEMAR
+- Leakage-controlled nested cross-validation
+- Final 1,000-permutation significance test
+- Reproduction of the reported tables and figures
+
+The released implementation will remove private file paths, Google Drive
+recovery cells, exploratory code, and dataset-specific local configuration.
+Configuration templates and environment requirements will be provided so that
+authorized users can reproduce the analyses with locally obtained datasets.
+
+### Current Release
+
+The current release includes:
+
+- Research manuscript
+- Methodological and data-access documentation
+- Aggregate statistical results
+- Publication-ready tables and figures
+- Citation metadata
+
+### Planned Code Release
+
+The forthcoming code release is intended to provide:
+
+- Modular Python scripts or clearly structured notebooks
+- A reproducible environment specification
+- Command-line or documented execution instructions
+- Configuration examples without private paths
+- Fixed random seeds and versioned analysis parameters
+- Automated generation of aggregate results and manuscript figures
+- Basic validation tests for key pipeline stages
+
+Raw EEG recordings, restricted participant information, and other
+dataset-controlled materials are not distributed through this repository.
+Researchers must obtain the source datasets through their respective access
+procedures.
+
+> **Research-use notice:** NeuroMDD is a research project. Its findings and
+> computational methods are not intended for clinical diagnosis, treatment,
+> or individual medical decision-making.
+ 
 
 ## Paper
 
