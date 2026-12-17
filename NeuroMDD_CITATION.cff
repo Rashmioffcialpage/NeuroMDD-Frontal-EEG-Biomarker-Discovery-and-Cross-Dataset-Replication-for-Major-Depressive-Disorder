@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use NeuroMDD, please cite the accompanying arXiv paper."
+title: "NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder"
+type: software
+authors:
+  - family-names: Thimmaraju
+    given-names: Rashmi
+  - family-names: Bedoui
+    given-names: Abla
+    name-suffix: Ph.D.
+repository-code: "https://github.com/Rashmioffcialpage/NeuroMDD"
+url: "https://arxiv.org/abs/2612.26612"
+date-released: 2026-12-16
+preferred-citation:
+  type: article
+  title: "NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder"
+  authors:
+    - family-names: Thimmaraju
+      given-names: Rashmi
+    - family-names: Bedoui
+      given-names: Abla
+  year: 2026
+  journal: arXiv
+  volume: "2612.26612"
+  url: "https://arxiv.org/abs/2612.26612"
