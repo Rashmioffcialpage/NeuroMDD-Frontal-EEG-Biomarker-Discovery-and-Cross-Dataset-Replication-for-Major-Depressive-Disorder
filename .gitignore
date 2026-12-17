@@ -1,0 +1,44 @@
+# Raw and restricted research data
+data/raw/
+data/external_validation/
+data/interim/
+*.edf
+*.set
+*.fdt
+
+# Dataset archives
+*EEG*.zip
+*MODMA*.zip
+*NEMAR*.zip
+
+# Participant-level information
+*subjects_information*
+*participant_biomarker_matrix*
+*participant_features*
+*participant_cohort*
+*subject_membership*
+*out_of_fold_predictions*
+*epoch_level*
+*retained_epoch*
+*clinical*
+
+# Credentials and local configuration
+.env
+.env.*
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
