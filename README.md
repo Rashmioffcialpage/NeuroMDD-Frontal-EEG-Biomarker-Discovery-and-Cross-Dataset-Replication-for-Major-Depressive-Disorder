@@ -114,49 +114,14 @@ The results support continued investigation of frontal beta-power associations w
 NeuroMDD/
 ├── README.md
 ├── CITATION.cff
-├── LICENSE
-├── requirements.txt
-├── environment.yml
-├── configs/
-│   ├── modma.yaml
-│   └── nemar.yaml
-├── data/
-│   ├── README.md
-│   ├── raw/                 # ignored; never commit restricted EEG data
-│   ├── interim/             # ignored if participant-level/sensitive
-│   └── derived/             # non-identifiable result tables only
+├── .gitignore
 ├── docs/
-│   ├── DATA_ACCESS.md
-│   ├── METHODS.md
-│   └── REPRODUCIBILITY.md
+│   └── DATA_ACCESS.md
 ├── paper/
 │   └── NeuroMDD_arXiv_2612.26612v1.pdf
-├── src/neuromdd/
-│   ├── __init__.py
-│   ├── preprocessing.py
-│   ├── features.py
-│   ├── statistics.py
-│   ├── stability.py
-│   ├── replication.py
-│   ├── modeling.py
-│   └── plotting.py
-├── scripts/
-│   ├── run_modma_pipeline.py
-│   ├── run_nemar_replication.py
-│   └── reproduce_paper_results.py
-├── notebooks/
-│   ├── 01_modma_quality_control.ipynb
-│   ├── 02_biomarker_discovery.ipynb
-│   ├── 03_temporal_stability.ipynb
-│   ├── 04_nemar_replication.ipynb
-│   └── 05_permutation_validated_ml.ipynb
 ├── results/
-│   ├── tables/
-│   └── figures/
-└── tests/
-    ├── test_preprocessing.py
-    ├── test_features.py
-    └── test_no_participant_leakage.py
+│   ├── figures/
+│   └── tables/
 ```
 
 ## Installation
@@ -164,8 +129,8 @@ NeuroMDD/
 After the environment files are finalized from the original analysis environment:
 
 ```bash
-git clone https://github.com/Rashmioffcialpage/NeuroMDD.git
-cd NeuroMDD
+git clone https://github.com/Rashmioffcialpage/NeuroMDD-Frontal-EEG-Biomarker-Discovery-and-Cross-Dataset-Replication-for-Major-Depressive-Disorder.git
+cd NeuroMDD-Frontal-EEG-Biomarker-Discovery-and-Cross-Dataset-Replication-for-Major-Depressive-Disorder
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 python -m pip install --upgrade pip
@@ -180,7 +145,7 @@ pip install -r requirements.txt
 4. Configure local paths using ignored environment variables or local configuration files.
 5. Do not commit names, clinical identifiers, raw EEG files, access credentials, or provider-restricted metadata.
 
-Detailed instructions should be placed in `docs/DATA_ACCESS.md` without redistributing protected data.
+See [`docs/DATA_ACCESS.md`](docs/DATA_ACCESS.md) for dataset access and handling guidance.
 
 ## Reproducing the Analysis
 
@@ -207,6 +172,8 @@ The reproduction script should regenerate all public, non-identifiable result ta
 
 R. Thimmaraju and A. Bedoui, **“NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder,”** arXiv:2612.26612, 2026.
 
+The paper PDF is available at [`paper/NeuroMDD_arXiv_2612.26612v1.pdf`](paper/NeuroMDD_arXiv_2612.26612v1.pdf).
+
 ```bibtex
 @misc{thimmaraju2026neuromdd,
   title        = {NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication for Major Depressive Disorder},
@@ -221,7 +188,7 @@ R. Thimmaraju and A. Bedoui, **“NeuroMDD: Frontal EEG Biomarker Discovery and 
 
 ## Citation
 
-If this work supports your research, please cite the paper using the BibTeX above or the repository's `CITATION.cff` file.
+If this work supports your research, please cite the paper using the BibTeX above or the repository's [`CITATION.cff`](CITATION.cff) file.
 
 ## Contact
 
